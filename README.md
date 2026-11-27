@@ -1,8 +1,8 @@
 # 26 November 2026 in One Image
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-7c3aed)](https://make.fun/bounty/news-image-20261126)
-[![make.fun competition](https://img.shields.io/badge/make.fun-competition-2563eb)](https://make.fun/c/news-image-20261126)
-[![make.fun kit](https://img.shields.io/badge/make.fun-kit-059669)](https://make.fun/c/news-image-20261126/kit)
+[![make.fun · news-image-20261126](https://make.fun/badge/news-image-20261126.svg)](https://make.fun/bounty/news-image-20261126?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
+[![rank](https://make.fun/badge/news-image-20261126/mift2609/news-image-20261126/rank.svg)](https://make.fun/bounty/news-image-20261126/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
+[![reward](https://make.fun/badge/news-image-20261126/mift2609/news-image-20261126/reward.svg)](https://make.fun/bounty/news-image-20261126?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
 
 A deterministic program that renders one 1024×1024 PNG summing up
 26 November 2026's world news — five stories, one image.
